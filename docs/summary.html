@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Man City verdict at a glance</title>
+<meta name="claude:search" content="A visual summary of a simulated sanctions hearing about Manchester City run on the Independent Commission's full 958-page decision. Shows the 47-point, £240m sanction, how the points add up, the size of the breach against past cases, where the panel landed between the two sides, how three experts converged, the multi-agent process, and how it compares with an earlier run. Infographic with bar and slope charts on white with a red accent.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121416);--ink:light-dark(#0b0d0e,#eef1f3);--muted:light-dark(#4f585e,#a3adb4);--line:light-dark(#d5dbe0,#2c3237);--panel:light-dark(#eef1f3,#1c2024);--red:light-dark(#d81f14,#ff5a4e);--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+section{padding:40px 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(26px,3.6vw,36px);max-width:26ch}
+section .lede{color:var(--muted);margin:8px 0 22px;max-width:70ch}
+.note{font-size:13px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--ink);color:var(--bg);padding:36px 0 32px}
+.hero .tag{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:13px;padding:4px 10px;border-radius:4px}
+.hero h1{font-size:clamp(34px,5.4vw,56px);margin-top:14px;max-width:20ch}
+.hero p{opacity:.8;max-width:64ch;margin:10px 0 0}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+@media(max-width:760px){.figs{grid-template-columns:1fr}}
+.fig{border:1px solid color-mix(in srgb,var(--bg) 22%,transparent);border-radius:8px;padding:18px}
+.fig .n{font:800 clamp(52px,8vw,84px)/.95 "Inter Tight",sans-serif}
+.fig .n small{font-size:.42em;font-weight:700}
+.fig .l{margin-top:8px;font-weight:600}
+.fig .s{font-size:14px;opacity:.75;margin-top:2px}
+.split{display:flex;gap:4px;margin-top:12px;height:12px}
+.split i{display:block;border-radius:3px;background:var(--red)}
+.split i+i{background:color-mix(in srgb,var(--bg) 55%,transparent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{font-size:13px;padding:5px 10px;border-radius:20px;border:1px solid color-mix(in srgb,var(--bg) 30%,transparent)}
+.chip.no{text-decoration:line-through;opacity:.7}
+</style>
+<header class="hero" id="hero"><div class="wrap">
+<span class="tag">AI-simulated verdict · not a real ruling</span>
+<h1>Premier League v Manchester City: 47 points and a £240m fine</h1>
+<p>A three-member AI panel of sports, legal and financial experts reheard the sanction on the Independent Commission's full 958-page decision. Two AI counsel argued for the harshest and the most lenient outcome. The panel decided unanimously.</p>
+<div class="figs">
+<div class="fig"><div class="n">47</div><div class="l">Points deducted</div><div class="s">30 in 2026-27, 17 from day one of 2027-28</div><div class="split"><i style="flex:30"></i><i style="flex:17"></i></div></div>
+<div class="fig"><div class="n"><small>£</small>240<small>m</small></div><div class="l">Fine, held in escrow</div><div class="s">Plus £40m only if this season's points slip and the club plays in Europe</div></div>
+<div class="fig"><div class="n">3–0</div><div class="l">Unanimous</div><div class="s">All three experts joined in full; no dissent</div></div>
+</div>
+<div class="chips">
+<span class="chip">Two-window embargo, suspended 5 seasons</span>
+<span class="chip">5 seasons of monitoring</span>
+<span class="chip">Accounts restated 2009/10–2017/18</span>
+<span class="chip no">Expulsion</span><span class="chip no">League Two</span><span class="chip no">Titles stripped or annotated</span>
+</div>
+</div></header>
+
+<style>
+.stack{display:flex;gap:2px;height:54px;margin-top:6px}
+.seg{border-radius:4px;display:flex;align-items:flex-end;padding:6px 8px;color:#fff;font:700 18px "Inter Tight",sans-serif;position:relative}
+.seg.c4,.seg.c2{color:#111}
+.seg.delay{background:repeating-linear-gradient(135deg,var(--line) 0 4px,transparent 4px 8px);border:1px dashed var(--muted);color:var(--ink)}
+.scale{position:relative;height:18px;font-size:12px;color:var(--muted);margin-top:6px}.scale span{position:absolute;transform:translateX(-50%)}.scale span:first-child{transform:none}.scale .end{right:0;transform:none}
+.blocks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,.7fr);gap:14px;margin-top:20px}
+@media(max-width:760px){.blocks{grid-template-columns:1fr 1fr}}
+.blk b{display:flex;align-items:center;gap:8px;font-family:"Inter Tight",sans-serif;font-size:17px}
+.blk b::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--c)}
+.blk .pts{font:800 30px "Inter Tight",sans-serif;margin-top:4px}
+.blk p{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.fine{display:flex;gap:2px;height:30px;margin-top:26px}
+.fine div{border-radius:4px;display:flex;align-items:center;padding:0 8px;font-weight:600;font-size:13px;color:#fff;white-space:nowrap;overflow:hidden}
+</style>
+<section id="points"><div class="wrap">
+<h2>How the 47 points add up</h2>
+<p class="lede">Each block is tied to one charge, so the Appeal Board can remove any block cleanly if a finding falls. No credit for cooperation was available.</p>
+<div class="stack" role="img" aria-label="Stacked bar: Charge 1 20 points, Charge 3 18, Charge 2 3, Charge 4 7, less 1 for delay, total 47">
+<div class="seg" style="flex:20;background:var(--s1)">20</div>
+<div class="seg" style="flex:18;background:var(--s2)">18</div>
+<div class="seg c2" style="flex:3;background:var(--s3)">3</div>
+<div class="seg c4" style="flex:7;background:var(--s4)">7</div>
+<div class="seg delay" style="flex:1" title="Delay credit"></div>
+</div>
+<div class="scale"><span style="left:0.00%">0</span><span style="left:20.83%">10</span><span style="left:41.67%">20</span><span style="left:62.50%">30</span><span style="left:83.33%">40</span><span class="end">47 net (48 − 1)</span></div>
+<div class="blocks">
+<div class="blk" style="--c:var(--s1)"><b>Dishonest accounting</b><div class="pts">20</div><p>Charge 1. Juventus reference 10, nine seasons +4, shams, backdated letters and misled auditors +4, concealed pay +2</p></div>
+<div class="blk" style="--c:var(--s2)"><b>PSR overspend</b><div class="pts">18</div><p>Charge 3. Entry 3 + 15 for scale: £282.1m over the limit in the worst window, 269% above it</p></div>
+<div class="blk" style="--c:var(--s3)"><b>UEFA break-even</b><div class="pts">3</div><p>Charge 2. Two UEFA-only seasons, less 1 for the 2014 settlement overlap</p></div>
+<div class="blk" style="--c:var(--s4)"><b>Obstruction</b><div class="pts">7</div><p>Charge 4. Documents, false responses and delaying tactics; 4(B) not proven</p></div>
+<div class="blk" style="--c:var(--line)"><b>Delay</b><div class="pts">−1</div><p>21 months after the hearing, not the club's doing</p></div>
+</div>
+<div class="fine" role="img" aria-label="Fine: £200m for Charges 1 and 3, £15m Charge 2, £25m Charge 4">
+<div style="flex:200;background:var(--muted);color:var(--bg)">£200m · Charges 1 and 3 jointly</div>
+<div style="flex:15;background:var(--s3);color:#111">£15m</div>
+<div style="flex:25;background:var(--s4);color:#111">£25m</div>
+</div>
+<p class="note">The £240m fine: £200m for Charges 1 and 3 jointly (set between the £141.3m fair-market-value benefit and the £282.1m worst excess), £15m for Charge 2, £25m for Charge 4.</p>
+</div></section>
+
+<style>
+.hb{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 8.5em;gap:10px 12px;align-items:center}
+.hb .nm{font-size:15px;text-align:right}
+.hb .nm b{font-family:"Inter Tight",sans-serif}
+.hb .tr{height:24px}
+.hb .tr i{display:block;height:100%;border-radius:0 4px 4px 0;background:var(--muted)}
+.hb .tr i.city{background:var(--red)}
+.hb .v{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;align-items:end;height:180px;margin-top:10px}
+.cols div{background:var(--s1);border-radius:4px 4px 0 0;position:relative}
+.cols div span{position:absolute;top:-20px;left:0;right:0;text-align:center;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.cl{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:6px;font-size:11px;color:var(--muted);text-align:center;margin-top:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.two h3{font-size:19px;margin-bottom:12px}
+</style>
+<section id="breach"><div class="wrap">
+<h2>The breach was eight times Forest's, and dishonest</h2>
+<p class="lede">The full decision restated City's accounts. Every past Premier League PSR case was an honest overspend; this one was hidden for nine seasons.</p>
+<div class="two">
+<div><h3>Amount over the £105m PSR limit (worst window)</h3>
+<div class="hb" role="img" aria-label="PSR excess: Man City 2017/18 £282.1m, Forest £34.5m, Leicester £20.8m, Everton I £19.5m, Everton II £16.6m">
+<span class="nm"><b>Man City</b> 2017/18</span><span class="tr"><i class="city" style="width:100%"></i></span><span class="v">£282.1m</span>
+<span class="nm">Man City 2015/16</span><span class="tr"><i class="city" style="width:73%;opacity:.55"></i></span><span class="v">£205.8m</span>
+<span class="nm">Man City 2016/17</span><span class="tr"><i class="city" style="width:66%;opacity:.55"></i></span><span class="v">£186.3m</span>
+<span class="nm">Nottingham Forest</span><span class="tr"><i style="width:12.2%"></i></span><span class="v">£34.5m · 4 pts</span>
+<span class="nm">Leicester City</span><span class="tr"><i style="width:7.4%"></i></span><span class="v">£20.8m · 6 pts</span>
+<span class="nm">Everton I</span><span class="tr"><i style="width:6.9%"></i></span><span class="v">£19.5m · 6 pts</span>
+<span class="nm">Everton II</span><span class="tr"><i style="width:5.9%"></i></span><span class="v">£16.6m · 2 pts</span>
+</div>
+<p class="note">Leicester's limit was £83m (EFL). Source: App 30, paras 14-15; precedent library.</p></div>
+<div><h3>Owner money booked as sponsorship, £m a season</h3>
+<div class="cols" role="img" aria-label="Tagged sums by season from £22.5m in 2009/10 to £134.7m in 2017/18, £830.69m in total">
+<div style="height:16.7%"><span>22.5</span></div><div style="height:21.2%"><span>28.5</span></div><div style="height:52.5%"><span>70.8</span></div><div style="height:78.5%"><span>105.8</span></div><div style="height:82.8%"><span>111.5</span></div><div style="height:79.6%"><span>107.2</span></div><div style="height:89.2%"><span>120.2</span></div><div style="height:96.2%"><span>129.6</span></div><div style="height:100%"><span>134.7</span></div>
+</div>
+<div class="cl"><span>09/10</span><span>10/11</span><span>11/12</span><span>12/13</span><span>13/14</span><span>14/15</span><span>15/16</span><span>16/17</span><span>17/18</span></div>
+<p class="note">£830.69m in total, out of £949.94m recorded as sponsorship; sponsors paid only £119.25m (para 72). Auditors were kept unaware.</p></div>
+</div>
+</div></section>
+
+<style>
+.spec{margin-top:8px}
+.srow{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr);gap:16px;align-items:center;margin-top:26px}
+.srow>b{font-family:"Inter Tight",sans-serif;font-size:17px}
+.axis{position:relative;height:64px}
+.axis::before{content:"";position:absolute;left:0;right:0;top:30px;height:3px;background:var(--line);border-radius:2px}
+.pin{position:absolute;top:0;transform:translateX(-50%);text-align:center;white-space:nowrap;font-size:13px}
+.pin::after{content:"";display:block;width:14px;height:14px;border-radius:50%;margin:5px auto 0;background:var(--muted);box-shadow:0 0 0 3px var(--bg)}
+.pin.panel{font-weight:700;color:var(--red)}
+.pin.panel::after{background:var(--red);width:18px;height:18px;margin-top:3px}
+.pin span{position:absolute;top:44px;left:50%;transform:translateX(-50%);color:var(--muted)}
+.pin.panel span{color:var(--red)}
+.pin.lo{transform:none}.pin.lo::after{margin-left:0}.pin.lo span{left:0;transform:none}
+.pin.hi{transform:translateX(-100%)}.pin.hi::after{margin-right:0}.pin.hi span{left:auto;right:0;transform:none}
+</style>
+<section id="spectrum"><div class="wrap">
+<h2>Nowhere near halfway between the two sides</h2>
+<p class="lede">The panel was told not to split the difference. Its sanction sits much closer to the club's end than the league's, because expulsion, League Two and 200 points had no basis in precedent or power.</p>
+<div class="spec">
+<div class="srow"><b>Points</b><div class="axis" role="img" aria-label="Points: club 0, panel 47, league 200">
+<div class="pin lo" style="left:0%">Club<span>0</span></div>
+<div class="pin panel" style="left:23.5%">Panel<span>47</span></div>
+<div class="pin hi" style="left:100%">League<span>200 + expulsion</span></div>
+</div></div>
+<div class="srow"><b>Fine</b><div class="axis" role="img" aria-label="Fine: club £166.3m, panel £240m, league £860.69m">
+<div class="pin" style="left:19.3%">Club<span>£166.3m</span></div>
+<div class="pin panel" style="left:27.9%">Panel<span>£240m</span></div>
+<div class="pin hi" style="left:100%">League<span>£860.69m</span></div>
+</div></div>
+</div>
+<p class="note">Final positions after replies. The club opened at £30m and no points, then raised its offer to £166.3m. Axes run from 0 to the league's ask.</p>
+</div></section>
+
+<style>
+.slope svg{width:100%;height:auto;display:block}
+.slope text{font-family:Inter,sans-serif;fill:var(--ink)}
+.slope .ax{stroke:var(--line)}
+.slope .ln{fill:none;stroke-width:2.5}
+.slope .t{fill:var(--muted);font-size:13px}
+</style>
+<section id="converge"><div class="wrap">
+<h2>Three experts, three numbers, one verdict</h2>
+<p class="lede">They opened 15 points and £350m apart. In deliberation each answered the others by name. The Financial Expert came down from 60 points, the Legal Expert more than tripled his fine, and all three signed the same order.</p>
+<div class="two slope">
+<div><h3>Points</h3>
+<svg viewBox="0 0 560 300" role="img" aria-label="Points by stage. Sports 45, 50, 47. Legal 45, 45, 47. Financial 60, 50, 47.">
+<g class="ax"><line x1="130" y1="30" x2="130" y2="260"/><line x1="300" y1="30" x2="300" y2="260"/><line x1="470" y1="30" x2="470" y2="260"/></g>
+<text class="t" x="130" y="285" text-anchor="middle">Opening</text><text class="t" x="300" y="285" text-anchor="middle">Deliberation</text><text class="t" x="470" y="285" text-anchor="middle">Final</text>
+<!-- y = 260 - (v-40)*10 for 40..63 -->
+<polyline class="ln" stroke="#9aa3a9" points="130,210 300,160 470,190"/>
+<polyline class="ln" stroke="#6b747a" points="130,210 300,210 470,190" stroke-dasharray="6 4"/>
+<polyline class="ln" stroke="#0b0d0e" style="stroke:var(--ink)" points="130,60 300,160 470,190"/>
+<g fill="var(--bg)" stroke-width="2.5"><circle cx="130" cy="210" r="5" stroke="#6b747a"/><circle cx="130" cy="60" r="5" style="stroke:var(--ink)"/><circle cx="300" cy="160" r="5" stroke="#9aa3a9"/><circle cx="300" cy="210" r="5" stroke="#6b747a"/></g>
+<circle cx="470" cy="190" r="8" style="fill:var(--red)"/>
+<text x="120" y="64" text-anchor="end" font-size="14">Financial 60</text>
+<text x="120" y="206" text-anchor="end" font-size="14">Sports, Legal 45</text>
+<text x="310" y="150" font-size="13">Sports, Financial 50</text>
+<text x="310" y="228" font-size="13">Legal 45</text>
+<text x="484" y="195" font-size="18" font-weight="700" style="fill:var(--red)">47</text>
+</svg></div>
+<div><h3>Fine (£m)</h3>
+<svg viewBox="0 0 560 300" role="img" aria-label="Fine by stage. Sports 175, 200, 240. Legal 75, 175, 240. Financial 425, 255, 240.">
+<g class="ax"><line x1="130" y1="30" x2="130" y2="260"/><line x1="300" y1="30" x2="300" y2="260"/><line x1="470" y1="30" x2="470" y2="260"/></g>
+<text class="t" x="130" y="285" text-anchor="middle">Opening</text><text class="t" x="300" y="285" text-anchor="middle">Deliberation</text><text class="t" x="470" y="285" text-anchor="middle">Final</text>
+<!-- y = 260 - v*0.5 -->
+<polyline class="ln" stroke="#9aa3a9" points="130,172.5 300,160 470,140"/>
+<polyline class="ln" stroke="#6b747a" stroke-dasharray="6 4" points="130,222.5 300,172.5 470,140"/>
+<polyline class="ln" style="stroke:var(--ink)" points="130,47.5 300,132.5 470,140"/>
+<g fill="var(--bg)" stroke-width="2.5"><circle cx="130" cy="172.5" r="5" stroke="#9aa3a9"/><circle cx="130" cy="222.5" r="5" stroke="#6b747a"/><circle cx="130" cy="47.5" r="5" style="stroke:var(--ink)"/><circle cx="300" cy="160" r="5" stroke="#9aa3a9"/><circle cx="300" cy="172.5" r="5" stroke="#6b747a"/><circle cx="300" cy="132.5" r="5" style="stroke:var(--ink)"/></g>
+<circle cx="470" cy="140" r="8" style="fill:var(--red)"/>
+<text x="120" y="52" text-anchor="end" font-size="14">Financial 425</text>
+<text x="120" y="177" text-anchor="end" font-size="14">Sports 175</text>
+<text x="120" y="227" text-anchor="end" font-size="14">Legal 75</text>
+<text x="310" y="124" font-size="13">Fin. 255</text>
+<text x="310" y="192" font-size="13">Sports 200, Legal 175</text>
+<text x="484" y="145" font-size="18" font-weight="700" style="fill:var(--red)">£240m</text>
+</svg></div>
+</div>
+<p class="note">Solid black: Financial Expert. Light grey: Sports Expert. Dashed: Legal Expert.</p>
+</div></section>
+
+<style>
+.pipe{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:s}
+@media(max-width:860px){.pipe{grid-template-columns:1fr 1fr}}
+.st{background:var(--panel);border-radius:8px;padding:16px;position:relative}
+.st .big{font:800 34px/1 "Inter Tight",sans-serif}
+.st b{display:block;margin-top:6px;font-family:"Inter Tight",sans-serif;font-size:16px}
+.st p{margin:4px 0 0;font-size:13px;color:var(--muted)}
+.st.end{background:var(--ink);color:var(--bg)}
+.st.end p{color:inherit;opacity:.75}
+.rounds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:18px}
+@media(max-width:860px){.rounds{grid-template-columns:1fr}}
+.rd{border-top:4px solid var(--ink);padding-top:8px}
+.rd:last-child{border-color:var(--red)}
+.rd b{font-family:"Inter Tight",sans-serif}
+.rd p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.dots{display:flex;gap:4px;margin-top:6px}
+.dots i{width:12px;height:16px;border-radius:2px;background:var(--line)}
+</style>
+<section id="process"><div class="wrap">
+<h2>From a 958-page decision to one order</h2>
+<p class="lede">Every role was its own AI agent with a professional brief. Nothing was summarised for them by hand. They worked from a cited digest of the whole decision.</p>
+<div class="pipe">
+<div class="st"><div class="big">958</div><b>Pages read</b><p>Main decision and 37 appendices, extracted page by page</p></div>
+<div class="st"><div class="big">31</div><b>Image pages OCR'd</b><p>Of 66 image pages; the rest were blank or redacted</p></div>
+<div class="st"><div class="big">12</div><b>Reader agents</b><p>Each digested one block of appendices, citing paragraphs</p></div>
+<div class="st"><div class="big">217k</div><b>Character case record</b><p>Digest, press context and the 14-case precedent library</p></div>
+<div class="st end"><div class="big">11</div><b>Hearing documents</b><p>Written by 11 role agents over five rounds, with a clerk condensing</p></div>
+</div>
+<div class="rounds">
+<div class="rd"><b>1 · Submissions</b><p>League and club counsel</p><div class="dots"><i></i><i></i></div></div>
+<div class="rd"><b>2 · Reports</b><p>Sports, legal, financial</p><div class="dots"><i></i><i></i><i></i></div></div>
+<div class="rd"><b>3 · Deliberation</b><p>Each answers the other two</p><div class="dots"><i></i><i></i><i></i></div></div>
+<div class="rd"><b>4 · Replies</b><p>Counsel answer the panel</p><div class="dots"><i></i><i></i></div></div>
+<div class="rd"><b>5 · Decision</b><p>Joint order, vote, reasons</p><div class="dots"><i style="background:var(--red)"></i></div></div>
+</div>
+</div></section>
+
+<style>
+.db{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:14px 16px;align-items:center}
+.db .nm{font-size:15px}
+.db .nm b{font-family:"Inter Tight",sans-serif}
+.track{position:relative;height:34px}
+.track::before{content:"";position:absolute;left:0;right:0;top:16px;height:2px;background:var(--line)}
+.track .bar{position:absolute;top:15px;height:4px;background:var(--muted);border-radius:2px}
+.track .d{position:absolute;top:9px;width:16px;height:16px;border-radius:50%;transform:translateX(-50%);box-shadow:0 0 0 3px var(--bg)}
+.track .d.v1{background:var(--bg);border:3px solid var(--muted)}
+.track .d.v2{background:var(--red)}
+.track .lb{position:absolute;top:-6px;font-size:12px;font-weight:600;transform:translateX(-50%);white-space:nowrap}
+.track .lb.v1{color:var(--muted)}
+.track .lb.v2{color:var(--red)}
+.key{display:flex;gap:18px;font-size:13px;color:var(--muted);margin:0 0 16px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.key .a::before{border:3px solid var(--muted);box-sizing:border-box}
+.key .b::before{background:var(--red)}
+.vs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+@media(max-width:760px){.vs{grid-template-columns:1fr}}
+.vs div{background:var(--panel);border-radius:8px;padding:14px}
+.vs b{font-family:"Inter Tight",sans-serif;font-size:22px}
+.vs p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+</style>
+<section id="compare"><div class="wrap">
+<h2>Better evidence, a harsher and more precise verdict</h2>
+<p class="lede">Verdict 1 ran on an 8,000-character file of press reports. Verdict 2 ran on the full decision, which quantified the overspend for the first time.</p>
+<div class="key"><span class="a">Verdict 1 (7 Oct, press reports)</span><span class="b">Verdict 2 (16 Dec, full decision)</span></div>
+<div class="db" role="img" aria-label="Points, verdict 1 then verdict 2: total 40 to 47; dishonest accounting 26 to 20; overspend 4 to 21 (PSR 18 plus UEFA 3); obstruction 12 to 7">
+<span class="nm"><b>Total points</b></span><div class="track"><div class="bar" style="left:66.7%;width:11.6%"></div><span class="lb v1" style="left:66.7%">40</span><span class="lb v2" style="left:78.3%">47</span><div class="d v1" style="left:66.7%"></div><div class="d v2" style="left:78.3%"></div></div>
+<span class="nm">Dishonest accounting</span><div class="track"><div class="bar" style="left:33.3%;width:10%"></div><span class="lb v2" style="left:33.3%">20</span><span class="lb v1" style="left:43.3%">26</span><div class="d v2" style="left:33.3%"></div><div class="d v1" style="left:43.3%"></div></div>
+<span class="nm">Overspend (PSR + UEFA)</span><div class="track"><div class="bar" style="left:6.7%;width:28.3%"></div><span class="lb v1" style="left:6.7%">4</span><span class="lb v2" style="left:35%">21</span><div class="d v1" style="left:6.7%"></div><div class="d v2" style="left:35%"></div></div>
+<span class="nm">Obstruction</span><div class="track"><div class="bar" style="left:11.7%;width:8.3%"></div><span class="lb v2" style="left:11.7%">7</span><span class="lb v1" style="left:20%">12</span><div class="d v2" style="left:11.7%"></div><div class="d v1" style="left:20%"></div></div>
+</div>
+<p class="note">Scale 0 to 60 points. Delay credit: −2 in verdict 1, −1 in verdict 2.</p>
+<div class="vs">
+<div><b>£100m → £240m</b><p>The fine is now pinned between two benefits the Commission found (£141.3m and £282.1m), so the "did cheating pay?" test is answered with numbers.</p></div>
+<div><b>2–1 → 3–0</b><p>Verdict 1 split over an unanchored fine. With the overspend quantified, the dissent disappeared.</p></div>
+<div><b>Annotation → none</b><p>Verdict 1 ordered a permanent note on the title record. Verdict 2 found no power for it and no corrupted results.</p></div>
+</div>
+</div></section>
+
+<style>
+footer{padding:28px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer p{margin:0;max-width:80ch}
+</style>
+<footer><div class="wrap"><p>AI-simulated analysis, not a real ruling and not legal advice. It is not a statement by the Premier League, Manchester City or any real person. The real sanction has not been decided: the club's appeal is being heard. Figures are taken from the Commission's decision dated 18 September 2026 (published 6 December 2026), as digested in the project's case record.</p></div></footer>
+</body>
+</html>

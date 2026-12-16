@@ -2,6 +2,22 @@
 
 > **AI-simulated analysis, not a real ruling.** Everything in this repository was written by AI models role-playing the participants in a mock football disciplinary hearing. It is not legal advice, not a statement by the Premier League, Manchester City or any real person, and not the outcome of any real proceedings. The real sanctions process in *Premier League v Manchester City* is separate and ongoing: the club's appeal is being heard, and no sanction has been set.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/hero-dark.png"><img src="docs/img/hero.png" alt="AI-simulated verdict: 47 points (30 in 2026-27, 17 in 2027-28), a £240m fine, unanimous; expulsion, League Two and title orders refused" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/points-dark.png"><img src="docs/img/points.png" alt="How the 47 points add up: dishonest accounting 20, PSR overspend 18, UEFA break-even 3, obstruction 7, less 1 for delay; fine £200m + £15m + £25m" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/breach-dark.png"><img src="docs/img/breach.png" alt="PSR excess: Man City £282.1m in 2017/18 against Forest £34.5m, Leicester £20.8m and Everton £19.5m; £830.69m of owner money booked as sponsorship over nine seasons" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/spectrum-dark.png"><img src="docs/img/spectrum.png" alt="Where the sanction sits: points 0 (club), 47 (panel), 200 (league); fine £166.3m, £240m, £860.69m" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/converge-dark.png"><img src="docs/img/converge.png" alt="How the three experts converged: points 45/45/60 to 47; fines £175m/£75m/£425m to £240m" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/process-dark.png"><img src="docs/img/process.png" alt="Process: 958 pages, 31 image pages OCR'd, 12 reader agents, 217k-character case record, 11 hearing documents over five rounds" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/compare-dark.png"><img src="docs/img/compare.png" alt="Verdict 1 versus verdict 2: total points 40 to 47, dishonest accounting 26 to 20, overspend 4 to 21, obstruction 12 to 7; fine £100m to £240m; 2-1 to unanimous" width="100%"></picture>
+
+The graphics are also a [single page](docs/summary.html) in the repo.
+
 A multi-agent "sanctions hearing" for football financial breaches. Two opposing counsel argue, three independent experts report and deliberate with each other, and the panel agrees a sanction together, ruling on each side's arguments and recording any dissent.
 
 It has been run twice on **Manchester City's 115 charges**: first on press reports (verdict 1), then on the Independent Commission's full 958-page decision (verdict 2). Verdict 2 is below, followed by how the tribunal works and the process behind it. The comparison with verdict 1 is at the end.
