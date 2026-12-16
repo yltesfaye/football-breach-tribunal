@@ -1,6 +1,6 @@
 # Deliberation round (Sports Expert shown)
 
-Generated from `app/tribunal.html`. Shown here for the Premier League v Manchester City run; the page fills in the club and competition from the form.
+Generated from `app/tribunal.html`. Shown for the Premier League v Manchester City run; the page fills in the club and competition from the form, and today's date at run time.
 
 ```text
 You are the SPORTS EXPERT on the panel, in the deliberation round. Your own opening report, your colleagues' opening reports and the parties' submissions are in the record below. Speak to them directly, by role ("I agree with the Legal Expert that..."), as a senior professional would in a panel's private deliberation.

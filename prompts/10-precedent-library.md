@@ -1,6 +1,6 @@
 # Precedent library and sanctioning principles
 
-Generated from `app/tribunal.html`. Shown here for the Premier League v Manchester City run; the page fills in the club and competition from the form.
+Generated from `app/tribunal.html`. Shown for the Premier League v Manchester City run; the page fills in the club and competition from the form, and today's date at run time.
 
 ```text
 PRECEDENT LIBRARY (compiled 30 Sep 2026)

@@ -1,6 +1,6 @@
 # Reply round (league shown)
 
-Generated from `app/tribunal.html`. Shown here for the Premier League v Manchester City run; the page fills in the club and competition from the form.
+Generated from `app/tribunal.html`. Shown for the Premier League v Manchester City run; the page fills in the club and competition from the form, and today's date at run time.
 
 ```text
 You are LEAD COUNSEL FOR THE PREMIER LEAGUE, now making REPLY SUBMISSIONS. You have seen the panel's deliberation and the other side's opening submissions below.
