@@ -1,0 +1,77 @@
+EVIDENCE FILE: Premier League v Manchester City (the "115 charges")
+Compiled 30 September 2026 from public reporting. Figures as reported by the outlets named.
+
+CASE STATUS
+- Charges issued: February 2023, after an investigation opened in December 2018 (following the Der Spiegel "Football Leaks" documents).
+- Hearing: began September 2024, concluded December 2024. 42 hearing days, 27 witnesses, "many tens of thousands of pages" of documents (Sky Sports).
+- Core Decision (guilt) published: 29 September 2026.
+- Result: guilty on 114 of 115 charges. Every financial charge was proven. One element of the non-cooperation charges was not proven (CBS Sports, Sky Sports).
+- Sanction: NOT yet decided. The same commission will hold a separate, private sanctions hearing. No date announced; the Premier League reportedly wants it concluded this season.
+- Appeal: City says it will appeal, citing "clear material errors, of law, principle and fact". Deadline reported as Friday 2 October 2026. A new three-person Appeal Board would hear it under Section W. Reports say sanctions can apply while an appeal is pending.
+- Further routes: Al Jazeera and Sky report no route to CAS, with only a possible High Court challenge on procedural fairness. CBS reports a narrow arbitration route. Sources disagree.
+
+CHARGE CATEGORIES (as announced February 2023)
+- ~54 charges: failing to provide accurate financial information (2009-10 to 2017-18)
+- ~14 charges: failing to accurately disclose manager and player remuneration
+- 5 charges: breaching UEFA Financial Fair Play rules (2013-14 to 2017-18)
+- 7 charges: breaching Premier League Profit and Sustainability Rules (2015-16 to 2017-18)
+- ~35 charges: failing to cooperate with the Premier League investigation (December 2018 to February 2023)
+
+KEY FINDINGS OF THE COMMISSION (as reported)
+- "Disguised funding scheme": City booked £949.94m of commercial income from Abu Dhabi sponsors. Only £119.25m came from the sponsors themselves; £830.69m was funded by the owner, Abu Dhabi United Group (ADUG). (Sky Sports, Sportcal)
+- Sponsorship deals were "sham" arrangements, priced "far in excess" of fair market value.
+- Around £70m of costs were hidden through sham image-rights and consultancy arrangements (Sportcal, Irish Times).
+- "Fordham arrangement" (part of "Project Longbow"): described as "little more than a front for ADUG". It overstated income by £24.5m and understated expenses by £49.414m. (Sky Sports)
+- Roberto Mancini: £8.866m of his pay was routed through a third-party consultancy agreement (Al Jazira) funded by ADUG, across four seasons (2009-2013). Found to be "a sham". No personal findings against Mancini, who was not a party to the case. (Yahoo Sports)
+- Other omitted remuneration: around £17m paid by ADUG (Sky Sports).
+- Accounts "did not show a true and fair view"; City would have breached spending limits "by a very substantial amount" if it had reported accurately (Al Jazeera).
+- "By its conduct the club clearly intended to circumvent the PL Rules."
+- City "made concerted efforts to stop and frustrate the PL investigation".
+- Evidence from "a number of important factual witnesses" for the club "was false in a number of key respects"; some witnesses were "dishonest".
+- Premier League: breaches were "extremely serious, significant, sustained and intentional".
+
+STATEMENTS
+- Richard Masters (Premier League CEO): "This disciplinary case, and this decision, are the most significant in Premier League history." The decision "details how the club systematically broke Premier League Rules for nearly a decade."
+- Manchester City: "disappointed and surprised". "The Club is innocent of the accusations... a comprehensive body of irrefutable evidence exists in support of all of its positions."
+- Khaldoon Al Mubarak (chairman), earlier: confidence in "proving the club's innocence is just as strong as when this began".
+- Ferran Soriano (CEO): called it a "Premier League conspiracy theory".
+
+AVAILABLE SANCTIONS
+- Rule W64 (as reported): fines, points deduction, expulsion, suspension, or "such other order" the commission thinks fit. Some argue that last power could reach titles.
+- There is no fixed sanctions grid for this type of breach.
+- Titles in the breach period: Premier League titles 2011-12, 2013-14 and 2017-18, plus FA Cup and League Cup wins. Yahoo reports four league titles, so the count varies by outlet. Nothing in the Premier League statement says titles will be removed.
+
+PRECEDENTS
+- Everton 2023-24: 10 points for a ~£19.5m PSR breach, cut to 6 on appeal. A further 2 points later that season for a second breach.
+- Nottingham Forest 2023-24: 4 points for a ~£34.5m PSR breach.
+- Derby County (EFL) 2021-22: 21 points in total (administration plus financial breaches).
+- Juventus 2005-06 (Calciopoli): titles stripped and relegated. 2023: 10 points for capital-gains accounting.
+- UEFA v Man City 2020: two-year European ban and €30m fine. CAS overturned the ban (many matters time-barred or not proven) and cut the fine to €10m for non-cooperation.
+
+EXPERT ESTIMATES (opinion, not fact)
+- Kieran Maguire: "add a zero" to past cases, implying 40-60 points.
+- Various outlets: from about 40 points up to relegation-level deductions. Tony Pulis: "a points deduction and a massive fine feels far more likely" than stripping titles.
+
+CURRENT SEASON CONTEXT (2026-27)
+- After 4 matches (around 18 September 2026): Arsenal 1st, 12 pts; Manchester City 2nd, 12 pts (Wikipedia). Other reports have City top.
+- Reported: Pep Guardiola left in May 2026; Enzo Maresca appointed June 2026 (Wikipedia; verify).
+- Some squad contracts reportedly lack relegation release clauses (CBS Sports).
+
+KNOCK-ON LIABILITY
+- Liverpool, Arsenal, Manchester United and Tottenham have lodged notices to preserve compensation claims. Estimates exceed £200m.
+- Precedent: Burnley's claim against Everton (reported settlement figures vary, £26m to £35m).
+
+SOURCES
+- Al Jazeera, 29 Sep 2026: https://www.aljazeera.com/sports/2026/9/29/man-city-guilty-of-all-serious-financial-breach-charges-premier-league
+- Al Jazeera, 30 Sep 2026: https://www.aljazeera.com/sports/2026/9/30/what-will-happen-to-man-city-after-the-premier-leagues-guilty-verdict
+- CBS Sports (verdict): https://www.cbssports.com/soccer/news/manchester-city-premier-league-commission-guilty-115-charges/
+- CBS Sports (what next): https://www.cbssports.com/soccer/news/manchester-city-appeal-process-penalties-premier-league-financial-ruling/
+- Sky Sports (key findings): https://www.skysports.com/football/news/13593407/man-city-charges-verdict-key-findings-the-fordham-arrangement-effectively-a-front-for-abu-dhabi-united-group
+- Sky Sports (appeal and sanction process): https://www.skysports.com/football/news/13593377/man-city-premier-league-charges-appeal-process-punishment-hearing-and-what-happens-now-after-guilty-verdict
+- Sportcal: https://www.sportcal.com/news/man-city-investigation-finds-900m-of-fake-income/
+- Irish Times: https://www.irishtimes.com/sport/soccer/2026/09/29/premier-league-confirms-manchester-city-found-guilty-of-financial-breaches/
+- Yahoo Sports (Mancini): https://sports.yahoo.com/articles/manchester-city-verdict-says-mancini-170000855.html
+- Yahoo Sports (what next): https://sports.yahoo.com/articles/manchester-citys-premier-league-charges-015026439.html
+- Original Football: https://originalfootball.substack.com/p/manchester-city-have-been-found-guilty
+- Africanews: https://www.africanews.com/2026/09/26/man-city-ready-to-fight-premier-league-as-rivals-prepare-compensation-claims/
+- Wikipedia, 2026-27 Premier League: https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League
